@@ -1,0 +1,22 @@
+/* NEW: Enhanced Mobile Button Sizes for Conversion (add at end of file) */
+@media (max-width: 768px) {
+    .btn {
+        padding: 1rem 2rem; /* Larger padding for easy tapping */
+        min-height: 48px; /* Touch target size */
+    }
+
+    .whatsapp-float {
+        width: 70px;
+        height: 70px; /* Larger on mobile */
+    }
+
+    .whatsapp-float img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .sticky-demo {
+        padding: 1rem 2rem;
+        font-size: 1.1rem; /* Bigger text for mobile */
+    }
+}
